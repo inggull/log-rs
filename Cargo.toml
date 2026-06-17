@@ -1,0 +1,11 @@
+[package]
+name = "log"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/log-rs"
+description = "A simple log output library"
+
+[dependencies]
+time = { path = "../time" }
